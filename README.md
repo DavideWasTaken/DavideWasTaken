@@ -1,10 +1,17 @@
 # Hi, I'm Davide 👋
 
-**Microsoft Dynamics 365 F&O · AI Solutions Specialist · Software Architect**  
+**Technical Consultant & AI Solutions Specialist at On-Consulting**  
 Milan, Italy
 
-I turn business needs into software solutions. Most of my work is on Microsoft Dynamics 365 Finance & Operations, where I design and build extensions, integrations and the custom applications around it. I'm also co-founder and chief operating officer of [ASSIOMA](https://assioma.ai/), an AI engineering company, where I help businesses figure out where AI is really worth it: which use case, which model, at what cost, and whether the data should stay on-premise or go to the cloud. I make extensive use of AI tools to accelerate development, while retaining full ownership of design.
+I work with **Microsoft Dynamics 365 Business Central** and **Dynamics 365 Finance & Operations (F&O)**. I build custom applications and integrations, and I install and configure solutions for clients.
 
-I started coding at seven and was a huge LEGO fan as a kid. I still love building things, especially hardware projects where software comes to life in the physical world. I also follow finance and investing, and how software and data can support better decisions.
+I use AI to explore design options and speed up development. When I work with clients, I start by asking them to walk me through a task that slows them down. That helps us decide where AI can save time and where a change to the process is enough. I also build AI features for industry-specific products.
+
+I was seven when my dad brought home our first computer. I grew up building with LEGO, and I still love the moment a piece of code brings a hardware project to life. Outside work, I follow financial markets and train at the gym.
+
+### Tools I’ve built for F&O developers
+
+- [docentric-skill](https://github.com/DavideWasTaken/docentric-skill) lets Claude create, edit and validate Docentric report templates.
+- [Pocket Session for D365 F&O](https://github.com/DavideWasTaken/pocket-session-d365fo) starts temporary Claude Code or Codex sessions on development VMs.
 
 **[More about me on davide.sh](https://davide.sh)** · [LinkedIn](https://www.linkedin.com/in/davide-gaglione/)

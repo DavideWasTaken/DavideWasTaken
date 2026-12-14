@@ -2,7 +2,9 @@
 
 **Technical Consultant · AI Solutions Specialist**
 
-I build software, explore new technologies and use AI to rethink how we develop applications and improve business processes. I’m particularly interested in understanding where AI genuinely adds value and how to turn that potential into practical solutions.
+At On-Consulting, I work on Microsoft Dynamics 365 Finance & Operations, building X++ customizations, integrations, and reports with Electronic Reporting.
+
+I also design software and automations beyond ERP. I use AI where it helps me understand a process faster, test edge cases, or turn a manual task into a reliable workflow.
 
 I was seven when my dad brought home our first computer. I grew up building with LEGO, and I still love the moment a piece of code brings a hardware project to life.
 
